@@ -1,0 +1,19 @@
+syntax = "proto3";
+
+package example;
+
+option java_package = "org.xyhan98.proto";
+option java_multiple_files = true;
+
+message Person {
+  string name = 1;
+  int32 id = 2;
+  string email = 3;
+  string phone = 4;
+}
+
+message ProcessedPerson {
+  Person original = 1;
+  Person modified = 2;
+  string message = 3;
+}
